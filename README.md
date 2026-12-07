@@ -4,7 +4,7 @@ A web-based training app for the classic cashier skill: making change by
 **counting back** — building from the purchase total up to the amount the
 customer handed you, the way a veteran register-jockey does it.
 
-**▶ Play it live: https://count-back.onrender.com/**
+**▶ Play it live: https://count-back.onrender.com/** (site goes dormant after 15 minutes, first load may take a minute)
 
 Built with Flask, Jinja2, and vanilla JS. No build step, no dependencies
 beyond Flask itself.
